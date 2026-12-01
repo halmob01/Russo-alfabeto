@@ -48,3 +48,8 @@ Il controllo del numero di file non certifica la correttezza della pronuncia: pe
 **Fonti e licenze:** modello [rhasspy/piper-voices — denis medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium); [MODEL_CARD](https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/denis/medium/MODEL_CARD) (dataset dichiarato CC0, modello derivato da lessac). Le condizioni relative ai pesi derivati vanno considerate separatamente per riusi commerciali. La dipendenza Piper è eseguita solo durante la build.
 
 Test locali: `node --test tests/*.test.mjs`, quindi `node scripts/audio-inventory.mjs`. La produzione dei file richiede Piper, il modello ONNX e FFmpeg.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): funzioni, applicazioni, dipendenze e limiti.
